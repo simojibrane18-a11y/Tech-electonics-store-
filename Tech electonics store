@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mobilier de Luxe - Abidjan</title>
+    <style>
+        :root {
+            --gold: #d4af37;
+            --dark: #1a1a1a;
+            --white: #ffffff;
+            --grey: #f4f4f4;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--grey);
+            color: var(--dark);
+        }
+
+        header {
+            background-color: var(--dark);
+            color: var(--white);
+            padding: 20px;
+            text-align: center;
+            border-bottom: 3px solid var(--gold);
+        }
+
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), url('votre-image-fond.jpg');
+            background-size: cover;
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+
+        .container {
+            max-width: 1100px;
+            margin: auto;
+            padding: 20px;
+        }
+
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-10px);
+        }
+
+        .card img {
+            width: 100%;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        .card-content {
+            padding: 20px;
+        }
+
+        .price {
+            font-size: 24px;
+            font-weight: bold;
+            color: #e67e22;
+        }
+
+        .badge {
+            background: #27ae60;
+            color: white;
+            padding: 5px 10px;
+            border-radius: 5px;
+            font-size: 14px;
+        }
+
+        .btn-whatsapp {
+            display: block;
+            background: #25D366;
+            color: white;
+            text-decoration: none;
+            text-align: center;
+            padding: 15px;
+            border-radius: 5px;
+            margin-top: 15px;
+            font-weight: bold;
+        }
+
+        .whatsapp-float {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: #25D366;
+            width: 60px;
+            height: 60px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            box-shadow: 2px 2px 10px rgba(0,0,0,0.3);
+            z-index: 100;
+        }
+
+        footer {
+            background: var(--dark);
+            color: white;
+            text-align: center;
+            padding: 40px 20px;
+            margin-top: 50px;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>LUXURY HOME ABIDJAN</h1>
+    <p>L'élégance Turque dans votre salle à manger</p>
+</header>
+
+<div class="hero">
+    <h2>OFFRE SPÉCIALE : Livraison + Installation GRATUITES</h2>
+    <p>Profitez de nos ensembles complets Table + 6 Chaises à prix imbattables.</p>
+</div>
+
+<div class="container">
+    <div class="product-grid">
+        
+        <div class="card">
+            <img src="URL_DE_VOTRE_IMAGE_1" alt="Table Motif Grec">
+            <div class="card-content">
+                <span class="badge">Import Turquie 🇹🇷</span>
+                <h3>Ensemble Royal Marbre</h3>
+                <p>Table haute finition avec motifs grecs dorés et 6 chaises confort.</p>
+                <div class="price">180 000 FCFA</div>
+                <a href="https://wa.me/VOTRE_NUMERO" class="btn-whatsapp">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+        <div class="card">
+            <img src="URL_DE_VOTRE_IMAGE_2" alt="Table Motif Mandala">
+            <div class="card-content">
+                <span class="badge">Import Turquie 🇹🇷</span>
+                <h3>Ensemble Mandala Chic</h3>
+                <p>Design artistique avec motifs mandalas marrons, idéal pour un salon moderne.</p>
+                <div class="price">180 000 FCFA</div>
+                <a href="https://wa.me/VOTRE_NUMERO" class="btn-whatsapp">Commander sur WhatsApp</a>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<a href="https://wa.me/VOTRE_NUMERO" class="whatsapp-float">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" width="35" alt="WhatsApp">
+</a>
+
+<footer>
+    <p>&copy; 2026 Luxury Home Abidjan - Livraison uniquement à Abidjan</p>
+    <p>Contact : +225 XX XX XX XX XX</p>
+</footer>
+
+</body>
+</html>
